@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0457-circular-array-loop](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0457-circular-array-loop) |
 | [0463-island-perimeter](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0463-island-perimeter) |
 | [0605-can-place-flowers](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0605-can-place-flowers) |
+| [0643-maximum-average-subarray-i](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1162-as-far-from-land-as-possible](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/1162-as-far-from-land-as-possible) |
 | [2126-destroying-asteroids](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/2126-destroying-asteroids) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0643-maximum-average-subarray-i](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 ## Prefix Sum
 |  |
 | ------- |
