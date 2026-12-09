@@ -1,46 +1,23 @@
 class Solution {
     public int totalFruit(int[] fruits) {
-        int n=fruits.length;
-        int ans=0;
-        int ac=0;
-        int bc=0;
-        int a=-1;
-        int b=-1;
-        for (int i=0;i<n;i++){
-            if (fruits[i]==a){
-                ac++;
-            }else if(fruits[i]==b){
-                bc++;
-            }else{
-                if (i-1>=0){
-                    if (fruits[i-1]==a){
-                        int l=i-1;
-                        int fa=0;
-                        while(l>=0 && fruits[l]==a){
-                            fa++;
-                            l--;
-                        }
-                        ac=fa;
-                        b=fruits[i];
-                        bc=1;
-                    }else{
-                        int l=i-1;
-                        int fb=0;
-                        while(l>=0 && fruits[l]==b){
-                            fb++;
-                            l--;
-                        }
-                        bc=fb;
-                        a=fruits[i];
-                        ac=1;
-                    }
-                }else{
-                    bc=1;
-                    b=fruits[i];
-                }
+        Map<Integer, Integer> map = new HashMap<>();
+        if(fruits.length == 0) return 0;
+        int k = 2;
+        int left = 0;
+        int best = 0;
+        for(int right = 0; right<fruits.length; right++){
+            int i = fruits[right];
+            map.put(i, map.getOrDefault(i, 0) + 1);
+
+            while(map.size()>k){
+                int j = fruits[left];
+                map.put(j, map.get(j) - 1);
+                if (map.get(j) == 0) map.remove(j);    
+                left++;
             }
-            ans=Math.max(ans,ac+bc);
+
+            best = Math.max(best, right - left + 1);
         }
-        return ans;
+        return best;
     }
 }
