@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [2211-count-collisions-on-a-road](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/2211-count-collisions-on-a-road) |
 ## Simulation
 |  |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0424-longest-repeating-character-replacement](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0457-circular-array-loop](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0457-circular-array-loop) |
 | [0904-fruit-into-baskets](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0904-fruit-into-baskets) |
 ## Depth-First Search
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0643-maximum-average-subarray-i](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
