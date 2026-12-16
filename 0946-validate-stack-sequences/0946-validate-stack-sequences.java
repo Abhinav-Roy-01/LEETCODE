@@ -1,17 +1,20 @@
 class Solution {
     public boolean validateStackSequences(int[] pushed, int[] popped) {
-        Stack<Integer> stack = new Stack<>();
-        int j = 0;
+        
+        int top = 0;
+        int popInd = 0;
 
-        for(int i = 0; i < pushed.length; i++) {
-            stack.push(pushed[i]);
+        for (int val : pushed) {
+            pushed[top] = val;
+            top++;
 
-            while(!stack.isEmpty() && j < popped.length && stack.peek() == popped[j]) {
-                stack.pop();
-                j++;
+            while (top > 0 && pushed[top - 1] == popped[popInd]) {
+                top--;
+                popInd++;
             }
         }
 
-        return j == popped.length;
+        return top == 0;
+
     }
 }
