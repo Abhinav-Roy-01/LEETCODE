@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0605-can-place-flowers](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0904-fruit-into-baskets) |
+| [0946-validate-stack-sequences](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0946-validate-stack-sequences) |
 | [0977-squares-of-a-sorted-array](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1162-as-far-from-land-as-possible](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/1162-as-far-from-land-as-possible) |
 | [2126-destroying-asteroids](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/2126-destroying-asteroids) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0143-reorder-list](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0234-palindrome-linked-list) |
+| [0946-validate-stack-sequences](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0946-validate-stack-sequences) |
 | [2211-count-collisions-on-a-road](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/2211-count-collisions-on-a-road) |
 ## Recursion
 |  |
@@ -94,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0946-validate-stack-sequences](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0946-validate-stack-sequences) |
 | [2211-count-collisions-on-a-road](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/2211-count-collisions-on-a-road) |
 ## Hash Table
 |  |
