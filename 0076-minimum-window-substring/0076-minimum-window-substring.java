@@ -1,69 +1,45 @@
-import java.util.*;
-
 class Solution {
     public String minWindow(String s, String t) {
 
-        if (s.length() < t.length()) return "";
+        int[] freq = new int[128];
 
-        Map<Character, Integer> map = new HashMap<>();
-
-        // Step 1: Store frequency of characters in t
         for (char c : t.toCharArray()) {
-            map.put(c, map.getOrDefault(c, 0) + 1);
+            freq[c]++;
         }
 
         int left = 0;
-        int required = map.size();
-        int formed = 0;
+        int count = t.length();
+        int minLen = Integer.MAX_VALUE;
+        int start = 0;
 
-        int minLength = Integer.MAX_VALUE;
-        int startIndex = 0;
-
-        Map<Character, Integer> window = new HashMap<>();
-
-        // Step 2: Expand the window
         for (int right = 0; right < s.length(); right++) {
 
             char c = s.charAt(right);
 
-            if (map.containsKey(c)) {
-
-                window.put(c, window.getOrDefault(c, 0) + 1);
-
-                if (window.get(c).equals(map.get(c))) {
-                    formed++;
-                }
+            if (freq[c] > 0) {
+                count--;
             }
 
-            // Step 3: Shrink the window while valid
-            while (formed == required) {
+            freq[c]--;
 
-                int windowLength = right - left + 1;
+            while (count == 0) {
 
-                // Update minimum window
-                if (windowLength < minLength) {
-                    minLength = windowLength;
-                    startIndex = left;
+                if (right - left + 1 < minLen) {
+                    minLen = right - left + 1;
+                    start = left;
                 }
 
-                char leftChar = s.charAt(left);
+                char l = s.charAt(left);
+                freq[l]++;
 
-                if (map.containsKey(leftChar)) {
-
-                    window.put(leftChar, window.get(leftChar) - 1);
-
-                    if (window.get(leftChar) < map.get(leftChar)) {
-                        formed--;
-                    }
+                if (freq[l] > 0) {
+                    count++;
                 }
 
                 left++;
             }
         }
 
-        // Step 4: Return result
-        return minLength == Integer.MAX_VALUE
-                ? ""
-                : s.substring(startIndex, startIndex + minLength);
+        return minLen == Integer.MAX_VALUE ? "" : s.substring(start, start + minLen);
     }
 }
