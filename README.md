@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0287-find-the-duplicate-number) |
 | [0457-circular-array-loop](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0457-circular-array-loop) |
+| [0567-permutation-in-string](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 ## Sorting
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0567-permutation-in-string) |
 | [2211-count-collisions-on-a-road](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/2211-count-collisions-on-a-road) |
 ## Simulation
 |  |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
 | [0457-circular-array-loop](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0457-circular-array-loop) |
+| [0567-permutation-in-string](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0904-fruit-into-baskets) |
 ## Depth-First Search
 |  |
@@ -120,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0643-maximum-average-subarray-i) |
 | [0904-fruit-into-baskets](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Abhinav-Roy-01/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
